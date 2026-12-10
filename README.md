@@ -37,5 +37,5 @@ Les **icônes SVG** utilisées dans ce projet proviennent de Font Awesome Free (
 
 ## Contact
 
-**Joan Barruel** — Intégrateur Web — Gap, France  
+**Joan Barruel** — Développeur Web — Gap, France  
 [portfolio](https://portfolio-2026-lac-tau.vercel.app/) [LinkedIn](#) · [GitHub](https://github.com/BarruelJ)

@@ -218,8 +218,20 @@ function renderSkillsCards() {
 const projectsData = {
 
     1: {
-        title: 'JV Nutrisport',
+        title: 'Suivea',
         number: '01',
+        image: 'images/suivea.webp',
+        alt: "Logiciel Suivea et son site vitrine, outil de suivi nutritionnel pour diététiciens",
+        tagline: "Logiciel de suivi nutritionnel et son site vitrine.",
+        tags: ['UI | UX', 'Produit', 'Web conception'],
+        description: "Logiciel conçu pour les diététiciens, nutritionnistes et coachs indépendants. Il réunit en un seul flux tout ce qu'une consultation demande, du dossier patient jusqu'au PDF final, avec des portions exprimées en mots du quotidien plutôt qu'en calories. Le site vitrine présente l'outil en suivant les étapes d'une consultation, sans noyer le visiteur sous les fonctionnalités.",
+        link: 'https://suivea.app/',
+        github: null
+    },
+
+    2: {
+        title: 'JV Nutrisport',
+        number: '02',
         image: 'images/jv-nutrisport.webp',
         alt: "Site vitrine de JV Nutrisport, nutritionniste du sport",
         tagline: "Site vitrine d'une nutritionniste du sport.",
@@ -228,9 +240,9 @@ const projectsData = {
         link: 'https://jv-site-nutrition.vercel.app/',
         github: null
     },
-    2: {
+    3: {
         title: 'Isolation Services & Environnement',
-        number: '02',
+        number: '03',
         image: 'images/ise.webp',
         alt: "Site vitrine d'Isolation Services & Environnement",
         tagline: "Site vitrine d'une entreprise d'isolation.",
@@ -239,9 +251,9 @@ const projectsData = {
         link: null,
         github: null
     },
-    3: {
+    4: {
         title: 'Hotel & Horizon',
-        number: '03',
+        number: '04',
         image: 'images/hotel-horizon.webp',
         alt: "Étude de cas Hotel & Horizon, site hôtelier avec module de réservation",
         tagline: "Étude de cas : site hôtelier avec réservation.",
@@ -250,9 +262,9 @@ const projectsData = {
         link: 'https://hotelhorizonhotel.vercel.app/',
         github: 'https://github.com/BarruelJ/Site-vitrine-h-telier-Next.js-Tailwind-CSS'
     },
-    4: {
+    5: {
         title: 'Perrine Garcin',
-        number: '04',
+        number: '05',
         image: 'images/perrine-garcin.webp',
         alt: "Identité visuelle de Perrine Garcin, naturopathe réflexologue",
         tagline: "Refonte de l'identité visuelle d'une naturopathe.",
@@ -261,9 +273,9 @@ const projectsData = {
         link: null,
         github: null
     },
-    5: {
+    6: {
         title: 'ALTek',
-        number: '05',
+        number: '06',
         image: 'images/altek.webp',
         alt: "Logo et bannière de la chaîne YouTube ALTek",
         tagline: "Refonte du logo d'une chaîne YouTube tech & DIY.",
@@ -272,17 +284,6 @@ const projectsData = {
         link: 'https://www.youtube.com/@ALTekFR',
         linkLabel: 'Voir la chaîne YouTube',
         github: null
-    },
-    6: {
-        title: 'Portfolio Interactif',
-        number: '06',
-        image: 'images/jb-portfolio.webp',
-        alt: 'Portfolio interactif avec animations GSAP',
-        tagline: 'Portfolio avec animations GSAP et scroll fluide.',
-        tags: ['GSAP', 'ScrollTrigger', 'Lenis'],
-        description: "Portfolio pensé comme une expérience de lecture continue, où le mouvement accompagne sans distraire. Animations GSAP, scroll fluide via Lenis et bascule clair/sombre naturelle, pour une interface qui s'efface au profit du contenu.",
-        link: 'https://portfolio-2026-lac-tau.vercel.app/',
-        github: 'https://github.com/BarruelJ/portfolio-2026'
     },
 };
 
